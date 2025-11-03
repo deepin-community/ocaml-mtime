@@ -1,5 +1,47 @@
-template-repository (1.0-1) unstable; urgency=medium
+ocaml-mtime (2.1.0-3) unstable; urgency=medium
 
-  * Initial release
+  * Fix missing files reported by dh_missing (Closes: #1114240)
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- Stéphane Glondu <glondu@debian.org>  Tue, 09 Sep 2025 15:06:59 +0200
+
+ocaml-mtime (2.1.0-2) unstable; urgency=medium
+
+  * Fix build on bytecode architectures
+
+ -- Stéphane Glondu <glondu@debian.org>  Mon, 23 Sep 2024 12:46:40 +0200
+
+ocaml-mtime (2.1.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Bump Standards-Version to 4.7.0
+
+ -- Stéphane Glondu <glondu@debian.org>  Mon, 23 Sep 2024 11:34:44 +0200
+
+ocaml-mtime (2.0.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Bump Standards-Version to 4.6.2
+
+ -- Stéphane Glondu <glondu@debian.org>  Sat, 22 Jul 2023 11:17:42 +0200
+
+ocaml-mtime (1.4.0-2) unstable; urgency=medium
+
+  * Fix FTBFS on bytecode architectures
+
+ -- Stéphane Glondu <glondu@debian.org>  Mon, 21 Feb 2022 14:43:14 +0100
+
+ocaml-mtime (1.4.0-1) unstable; urgency=medium
+
+  [ Stéphane Glondu ]
+  * New upstream release
+
+  [ Debian Janitor ]
+  * Use secure URI in Homepage field.
+
+ -- Stéphane Glondu <glondu@debian.org>  Mon, 21 Feb 2022 11:27:11 +0100
+
+ocaml-mtime (1.3.0-1) unstable; urgency=medium
+
+  * Initial release (Closes: #1000394)
+
+ -- Stéphane Glondu <glondu@debian.org>  Wed, 24 Nov 2021 08:21:35 +0100
